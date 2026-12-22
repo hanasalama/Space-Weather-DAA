@@ -1,0 +1,10 @@
+step,n_rows,time_s,peak_mem_MB,complexity
+resample 1-min -> 5-min (7 cols),38876,0.0081,4.49,O(n)
+join telemetry + space weather,7775,0.0093,7.02,O(n + m)
+10 lag features,7775,0.0055,1.26,O(n*k)
+rolling mean+std (window 36),7775,0.0016,0.32,O(n)
+correlation matrix (72 features),7487,0.1359,9.21,O(n*p^2)
+mutual information (72 features),4608,2.6517,10.73,~O(p*n*log n)
+random forest importance (100 trees),4608,16.5847,3.99,O(T*m*n*log n)
+HistGradientBoosting (100 iter),4608,3.5691,12.21,O(iter*n*p)
+"lagged cross-corr, 1 pair x 577 lags",7775,0.5131,0.33,O(L*n)

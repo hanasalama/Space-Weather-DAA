@@ -1,0 +1,65 @@
+target,fold,set,n_features,rmse
+y_total,fold1,A all (72),72,0.1745231655849771
+y_total,fold1,B orbit only,5,0.16722586253202626
+y_total,fold1,C orbit+power hist,21,0.18454189206775
+y_total,fold1,D orbit+space wx,56,0.17224102766532667
+y_total,fold1,E corr filter,63,0.17519693197239133
+y_total,fold1,F mutual info top15,15,0.18266850067301577
+y_total,fold1,G rf importance top15,15,0.18409435968355276
+y_total,fold1,ref: seasonal naive (lag18),1,0.23650839243128208
+y_total,fold2,A all (72),72,0.1755499571591591
+y_total,fold2,B orbit only,5,0.16209052376042943
+y_total,fold2,C orbit+power hist,21,0.18155276997179823
+y_total,fold2,D orbit+space wx,56,0.17124953998982323
+y_total,fold2,E corr filter,60,0.1752351638075171
+y_total,fold2,F mutual info top15,15,0.17971857933646684
+y_total,fold2,G rf importance top15,15,0.17669041718474557
+y_total,fold2,ref: seasonal naive (lag18),1,0.22717863944042438
+y_total,fold3,A all (72),72,0.178600796404833
+y_total,fold3,B orbit only,5,0.1691905079408053
+y_total,fold3,C orbit+power hist,21,0.1807869842367379
+y_total,fold3,D orbit+space wx,56,0.17934147983495316
+y_total,fold3,E corr filter,58,0.17811566277227736
+y_total,fold3,F mutual info top15,15,0.1849314318394511
+y_total,fold3,G rf importance top15,15,0.1804491579305515
+y_total,fold3,ref: seasonal naive (lag18),1,0.25351566144157606
+y_total,final_test,A all (72),72,0.17806222215028922
+y_total,final_test,B orbit only,5,0.16757822658595337
+y_total,final_test,C orbit+power hist,21,0.17205476530099365
+y_total,final_test,D orbit+space wx,56,0.17575386337119905
+y_total,final_test,E corr filter,59,0.18089032765688282
+y_total,final_test,F mutual info top15,15,0.1704207698104147
+y_total,final_test,G rf importance top15,15,0.17960897345445026
+y_total,final_test,ref: seasonal naive (lag18),1,0.2557305452160135
+y_sun,fold1,A all (72),72,0.1674261826593058
+y_sun,fold1,B orbit only,5,0.15845416939704957
+y_sun,fold1,C orbit+power hist,21,0.16858315560701562
+y_sun,fold1,D orbit+space wx,56,0.16762736634733175
+y_sun,fold1,E corr filter,63,0.17030507410546036
+y_sun,fold1,F mutual info top15,15,0.16816584707682442
+y_sun,fold1,G rf importance top15,15,0.17102608509501552
+y_sun,fold1,ref: train mean,0,0.15840340523570612
+y_sun,fold2,A all (72),72,0.17674550501856648
+y_sun,fold2,B orbit only,5,0.16332393220293875
+y_sun,fold2,C orbit+power hist,21,0.17754453024338146
+y_sun,fold2,D orbit+space wx,56,0.1743120308154265
+y_sun,fold2,E corr filter,59,0.17642107901435372
+y_sun,fold2,F mutual info top15,15,0.1752230073324656
+y_sun,fold2,G rf importance top15,15,0.17543453797328096
+y_sun,fold2,ref: train mean,0,0.16333528514058684
+y_sun,fold3,A all (72),72,0.1700150445128648
+y_sun,fold3,B orbit only,5,0.16300751770374627
+y_sun,fold3,C orbit+power hist,21,0.17277303538734426
+y_sun,fold3,D orbit+space wx,56,0.16941114548419375
+y_sun,fold3,E corr filter,58,0.16889227489634168
+y_sun,fold3,F mutual info top15,15,0.17241229022181867
+y_sun,fold3,G rf importance top15,15,0.16881433460842968
+y_sun,fold3,ref: train mean,0,0.16322973198351193
+y_sun,final_test,A all (72),72,0.16553876519282876
+y_sun,final_test,B orbit only,5,0.15760500186871523
+y_sun,final_test,C orbit+power hist,21,0.16280154074329029
+y_sun,final_test,D orbit+space wx,56,0.1635056236136743
+y_sun,final_test,E corr filter,58,0.16042196079772758
+y_sun,final_test,F mutual info top15,15,0.16778691765460066
+y_sun,final_test,G rf importance top15,15,0.16535782839689542
+y_sun,final_test,ref: train mean,0,0.15685959103341304

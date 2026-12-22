@@ -69,7 +69,7 @@ flowchart LR
 ```bash
 git clone https://github.com/hanasalama/Space-Weather-DAA.git
 cd Space-Weather-DAA
-pip install pandas numpy matplotlib scikit-learn scipy openpyxl tensorflow jupyter
+pip install -r requirements.txt
 jupyter notebook
 ```
 
